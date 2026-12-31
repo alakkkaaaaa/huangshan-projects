@@ -1,0 +1,48 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-10-13",
+  "assets": [
+    {
+      "style": "pixel-person",
+      "name": "talk-small",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-dee3ae77-adcf-4ba7-a8de-c002634293a3.png",
+      "prompt": "Edit the supplied PIXEL-ART master sprite as a minimal animation frame. Preserve exactly the same pixel grid, restricted palette, canvas dimensions, head position and tilt, skin shading, nose, body, black shirt, transparent alpha, crop and proportions. Do not move, zoom or redraw the body. Change only the requested facial feature; all surrounding pixels should remain identical. Keep crisp square pixels, no smooth photographic texture, no anti-aliasing, no text or background. Change ONLY the mouth to slightly parted lips with a small dark opening as a quiet speech intermediate. Eyes and eyebrows unchanged."
+    },
+    {
+      "style": "pixel-person",
+      "name": "talk-open",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-6cfa26a8-654d-449e-991c-9508f60a87b9.png",
+      "prompt": "Edit the supplied PIXEL-ART master sprite as a minimal animation frame. Preserve exactly the same pixel grid, restricted palette, canvas dimensions, head position and tilt, skin shading, nose, body, black shirt, transparent alpha, crop and proportions. Do not move, zoom or redraw the body. Change only the requested facial feature; all surrounding pixels should remain identical. Keep crisp square pixels, no smooth photographic texture, no anti-aliasing, no text or background. Change ONLY the mouth to moderately open as speaking 'ah', with restrained natural teeth pixels and dark mouth interior. No shout or yawn. Eyes and eyebrows unchanged."
+    },
+    {
+      "style": "pixel-person",
+      "name": "happy",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-7e376b9d-efb7-46cd-bdab-c3585c578667.png",
+      "prompt": "Edit the supplied PIXEL-ART master sprite as a minimal animation frame. Preserve exactly the same pixel grid, restricted palette, canvas dimensions, head position and tilt, skin shading, nose, body, black shirt, transparent alpha, crop and proportions. Do not move, zoom or redraw the body. Change only the requested facial feature; all surrounding pixels should remain identical. Keep crisp square pixels, no smooth photographic texture, no anti-aliasing, no text or background. Change ONLY the mouth to a gentle closed-mouth friendly smile, lifting the corners slightly. Do not change eyes, eyebrows or head."
+    },
+    {
+      "style": "pixel-person",
+      "name": "curious",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-17e8e1f4-2344-4f3b-b2e3-853bc31c73f8.png",
+      "prompt": "Edit the supplied PIXEL-ART master sprite as a minimal animation frame. Preserve exactly the same pixel grid, restricted palette, canvas dimensions, head position and tilt, skin shading, nose, body, black shirt, transparent alpha, crop and proportions. Do not move, zoom or redraw the body. Change only the requested facial feature; all surrounding pixels should remain identical. Keep crisp square pixels, no smooth photographic texture, no anti-aliasing, no text or background. Change ONLY the eyes and eyebrows to mildly curious: slightly raised eyebrow and slightly wider open eyes. Mouth must stay exactly the same closed neutral mouth."
+    },
+    {
+      "style": "pixel-person",
+      "name": "sad",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-c64d7e40-7677-440a-808e-67a8a6d95e3d.png",
+      "prompt": "Edit the supplied PIXEL-ART master sprite as a minimal animation frame. Preserve exactly the same pixel grid, restricted palette, canvas dimensions, head position and tilt, skin shading, nose, body, black shirt, transparent alpha, crop and proportions. Do not move, zoom or redraw the body. Change only the requested facial feature; all surrounding pixels should remain identical. Keep crisp square pixels, no smooth photographic texture, no anti-aliasing, no text or background. Change ONLY the mouth corners and the eyes/inner eyebrows slightly to mild disappointment, mouth closed. No tears or dramatic distortion."
+    },
+    {
+      "style": "pixel-person",
+      "name": "blink",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-f06ac517-f278-4545-80e5-0d3ac708fa59.png",
+      "prompt": "Edit the supplied PIXEL-ART master sprite as a minimal animation frame. Preserve exactly the same pixel grid, restricted palette, canvas dimensions, head position and tilt, skin shading, nose, body, black shirt, transparent alpha, crop and proportions. Do not move, zoom or redraw the body. Change only the requested facial feature; all surrounding pixels should remain identical. Keep crisp square pixels, no smooth photographic texture, no anti-aliasing, no text or background. Change ONLY the eyelids to fully naturally closed eyes, a blink frame. Eyebrows, mouth and head remain unchanged."
+    },
+    {
+      "style": "pixel-person",
+      "name": "eyes-half",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-bd533d73-3058-4319-ba4f-ffa4c9f40fb0.png",
+      "prompt": "Edit the supplied PIXEL-ART master sprite as a minimal animation frame. Preserve exactly the same pixel grid, restricted palette, canvas dimensions, head position and tilt, skin shading, nose, body, black shirt, transparent alpha, crop and proportions. Do not move, zoom or redraw the body. Change only the requested facial feature; all surrounding pixels should remain identical. Keep crisp square pixels, no smooth photographic texture, no anti-aliasing, no text or background. Change ONLY the upper eyelids to halfway lowered, a half-closed blink intermediate, leaving part of each eye visible. Eyebrows and mouth remain unchanged."
+    }
+  ]
+}

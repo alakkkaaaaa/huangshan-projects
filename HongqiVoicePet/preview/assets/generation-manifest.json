@@ -1,0 +1,60 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-10-13",
+  "assets": [
+    {
+      "style": "portrait",
+      "name": "talk-small",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-fc11a519-ee63-4d14-ab22-7b3d62719d53.png",
+      "prompt": "Edit the provided transparent photorealistic desktop-pet master frame. This is a minimal expression edit for animation: preserve the exact same man, canvas size, head placement, head tilt, body pose, black shirt, skin texture, lighting, transparent alpha background, crop and silhouette. Do not move, resize, recenter or zoom the subject. Do not add background, objects, text, labels or watermark. Make only the requested small facial expression change. The rest of the image should stay as close to pixel-identical as possible. Preserve identity and natural facial anatomy. Open the lips slightly, as if quietly pronouncing a syllable. Show a small natural dark opening between the lips, with no broad smile; preserve the eyes, cheeks and eyebrows exactly."
+    },
+    {
+      "style": "portrait",
+      "name": "talk-open",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-4774136d-bde6-42dc-89d9-fafbba211d51.png",
+      "prompt": "Edit the provided transparent photorealistic desktop-pet master frame. This is a minimal expression edit for animation: preserve the exact same man, canvas size, head placement, head tilt, body pose, black shirt, skin texture, lighting, transparent alpha background, crop and silhouette. Do not move, resize, recenter or zoom the subject. Do not add background, objects, text, labels or watermark. Make only the requested small facial expression change. The rest of the image should stay as close to pixel-identical as possible. Preserve identity and natural facial anatomy. Open the mouth moderately as if speaking the vowel 'ah'. Show a believable mouth opening and a little natural teeth visibility, not exaggerated, shouting or yawning. Preserve the eyes and eyebrows exactly."
+    },
+    {
+      "style": "portrait",
+      "name": "happy",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-4006e897-5973-4527-b8aa-e28e7f61cd82.png",
+      "prompt": "Edit the provided transparent photorealistic desktop-pet master frame. This is a minimal expression edit for animation: preserve the exact same man, canvas size, head placement, head tilt, body pose, black shirt, skin texture, lighting, transparent alpha background, crop and silhouette. Do not move, resize, recenter or zoom the subject. Do not add background, objects, text, labels or watermark. Make only the requested small facial expression change. The rest of the image should stay as close to pixel-identical as possible. Preserve identity and natural facial anatomy. Give him a subtle friendly closed-mouth smile: gently raise the lip corners and soften the eyes, preserving the original face shape and head pose. No wide grin or exposed teeth."
+    },
+    {
+      "style": "portrait",
+      "name": "curious",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-51695b44-eb59-4db8-98d4-102642a716d9.png",
+      "prompt": "Edit the provided transparent photorealistic desktop-pet master frame. This is a minimal expression edit for animation: preserve the exact same man, canvas size, head placement, head tilt, body pose, black shirt, skin texture, lighting, transparent alpha background, crop and silhouette. Do not move, resize, recenter or zoom the subject. Do not add background, objects, text, labels or watermark. Make only the requested small facial expression change. The rest of the image should stay as close to pixel-identical as possible. Preserve identity and natural facial anatomy. Give him a mild curious expression: slightly raise one eyebrow and slightly widen the eyes, keeping the lips closed and the head completely in its original position."
+    },
+    {
+      "style": "portrait",
+      "name": "sad",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-b3b28042-12e5-432c-a89b-b185fff64b5b.png",
+      "prompt": "Edit the provided transparent photorealistic desktop-pet master frame. This is a minimal expression edit for animation: preserve the exact same man, canvas size, head placement, head tilt, body pose, black shirt, skin texture, lighting, transparent alpha background, crop and silhouette. Do not move, resize, recenter or zoom the subject. Do not add background, objects, text, labels or watermark. Make only the requested small facial expression change. The rest of the image should stay as close to pixel-identical as possible. Preserve identity and natural facial anatomy. Give him a mild disappointed expression: subtly lower the mouth corners and gently lift the inner brows, lips closed. No crying, tears or dramatic face distortion."
+    },
+    {
+      "style": "portrait",
+      "name": "blink",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-27931ad1-126b-483c-9989-9573a9dafa8e.png",
+      "prompt": "Edit the provided transparent photorealistic desktop-pet master frame. This is a minimal expression edit for animation: preserve the exact same man, canvas size, head placement, head tilt, body pose, black shirt, skin texture, lighting, transparent alpha background, crop and silhouette. Do not move, resize, recenter or zoom the subject. Do not add background, objects, text, labels or watermark. Make only the requested small facial expression change. The rest of the image should stay as close to pixel-identical as possible. Preserve identity and natural facial anatomy. Close both eyelids naturally for a single blink frame. Keep the mouth fully closed and unchanged, and preserve the same head pose, eyebrows and all other features. No sleeping head movement."
+    },
+    {
+      "style": "portrait",
+      "name": "neutral",
+      "source": "C:/Users/26379/.codex/generated_images/01a1244e-08f6-75e3-9fa6-c8084a04e074/exec-85859cc1-2546-47ec-827a-42b89a1858f5.png",
+      "prompt": "Transparent cutout of the original color portrait, neutral closed-mouth master; preserve identity, pose, lighting and black shirt."
+    },
+    {
+      "style": "portrait",
+      "name": "eyes-half",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-024bfb5c-7500-4fd2-8918-1cae628b72b7.png",
+      "prompt": "Minimal identity-preserving edit of the exact transparent portrait master for a desktop-pet eye animation. Keep the canvas dimensions, position, pose, head angle, body, hair, eyebrows, nose, closed mouth, black shirt, lighting, alpha background and facial skin as close to pixel-identical as possible. Change ONLY the eyelids: lower both upper eyelids halfway, producing a natural HALF-CLOSED intermediate blink frame, with both eyes still partly visible. Do not fully close the eyes, squint, smile, tilt or move the head. This frame sits between open eyes and fully closed eyes in a blink animation. No other changes, no text, no background."
+    },
+    {
+      "style": "pixel-person",
+      "name": "neutral",
+      "source": "C:\\Users\\26379\\.codex\\generated_images\\01a1244e-08f6-75e3-9fa6-c8084a04e074\\exec-2b3b620c-62ee-4e7f-8c47-7dfcc86cbe28.png",
+      "prompt": "Transform this exact man into a clean 2D pixel-art upper-body desktop-pet sprite. Retain his recognizable broad round face, very short black hair, original slight head tilt and black crew-neck shirt, and keep the head, shoulders, torso crop and framing positioned like the reference. Neutral relaxed face, open eyes, closed mouth. Portrait 3:4 transparent canvas. Use a genuinely coarse and consistent pixel grid, approximately 108 by 144 logical pixels scaled up with crisp nearest-neighbor square edges. Limited warm skin-tone palette, dark charcoal hair/shirt, restrained pixel shading, clear facial features readable on a small screen. No photorealistic skin texture or gradients, no anti-aliased painted edges, no illustration outline stroke, no background, no text or accessories. Keep proportions natural, not a child or tiny chibi body. This will be a fixed master sprite for independent eye and mouth animation."
+    }
+  ]
+}

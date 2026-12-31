@@ -1,0 +1,12 @@
+{
+  "stage": "layout_installed_waiting_user_validation",
+  "hardwareInstalled": true,
+  "mainUpdateVerified": true,
+  "iconUpdateVerified": true,
+  "iconSha256": "3cffb631caace5e5e7b2193c5177e0a2af79ec48585d5a318d07e1ce722b391c",
+  "installedMainSha256": "c2552cb25b8dd3c4616a9ba373656826bd446330f7e1db344a4043f4726dea7c",
+  "observedGameOver": false,
+  "observedRestart": true,
+  "observedMoves": true,
+  "observedCleanExits": 0
+}

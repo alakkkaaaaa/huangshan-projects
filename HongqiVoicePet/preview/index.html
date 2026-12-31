@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>洪起 · 桌宠实时预览</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="portrait.css">
+  <link rel="stylesheet" href="comic.css">
+</head>
+<body>
+  <main class="workspace">
+    <header class="page-header">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span><div><h1>洪起的桌面</h1><p>黄山派电子桌宠 · 外观与交互预览</p></div></div>
+      <span class="preview-badge"><span></span>界面模拟</span>
+    </header>
+    <div class="layout">
+      <section class="stage" aria-label="桌宠屏幕预览">
+        <div class="stage-caption"><span>黄山派屏幕</span><span>390 × 450</span></div>
+        <div class="device">
+          <div class="screen" id="pet-screen" data-state="idle">
+            <svg class="pet-svg" viewBox="0 0 390 450" role="img" aria-label="圆形洪起桌宠">
+              <defs><radialGradient id="pet-glow"><stop offset="0" stop-color="#cce8c9" stop-opacity=".12"/><stop offset="1" stop-color="#cce8c9" stop-opacity="0"/></radialGradient></defs>
+              <text x="36" y="46" class="screen-name">洪起</text>
+              <text x="36" y="69" class="screen-subtitle" id="screen-status">在这里等你</text>
+              <text x="354" y="43" text-anchor="end" class="screen-clock" id="screen-clock">--:--</text>
+              <g class="status-dot"><circle cx="290" cy="64" r="3"/><text x="302" y="68">预览</text></g>
+              <circle cx="195" cy="211" r="125" fill="url(#pet-glow)"/>
+              <ellipse class="ground-shadow" cx="195" cy="304" rx="65" ry="9"/>
+              <g class="pet-float">
+                <g class="pet-body">
+                  <g class="antenna"><path d="M195 141 V123"/><circle cx="195" cy="119" r="6"/></g>
+                  <ellipse class="foot left-foot" cx="161" cy="285" rx="20" ry="13"/>
+                  <ellipse class="foot right-foot" cx="229" cy="285" rx="20" ry="13"/>
+                  <g class="left-arm"><ellipse cx="119" cy="236" rx="15" ry="23" transform="rotate(16 119 236)"/></g>
+                  <g class="right-arm"><ellipse cx="271" cy="236" rx="15" ry="23" transform="rotate(-16 271 236)"/></g>
+                  <path class="body-outline" d="M195 135 C145 135 122 164 122 213 C122 262 151 289 195 289 C239 289 268 262 268 213 C268 164 245 135 195 135Z"/>
+                  <path class="body-highlight" d="M143 179 Q155 154 179 153"/>
+                  <g class="face">
+                    <g class="eyes"><rect class="eye eye-left" x="160" y="191" width="13" height="24" rx="6.5"/><rect class="eye eye-right" x="217" y="191" width="13" height="24" rx="6.5"/></g>
+                    <ellipse class="cheek" cx="153" cy="226" rx="12" ry="6"/><ellipse class="cheek" cx="237" cy="226" rx="12" ry="6"/>
+                    <path id="pet-mouth" class="mouth" d="M184 224 Q195 235 206 224"/>
+                    <ellipse class="speaking-mouth" cx="195" cy="230" rx="9" ry="12"/>
+                  </g>
+                  <circle class="belly" cx="195" cy="263" r="7"/>
+                </g>
+              </g>
+              <g class="portrait-layer">
+                <svg x="76" y="86" width="238" height="246" viewBox="0 0 1086 1448" overflow="visible">
+                  <defs>
+                    <filter id="face-feather"><feGaussianBlur stdDeviation="7"/></filter>
+                    <mask id="eye-region" maskUnits="userSpaceOnUse" x="0" y="0" width="1086" height="1448"><g fill="white" filter="url(#face-feather)"><ellipse cx="365" cy="461" rx="112" ry="86" transform="rotate(-15 365 461)"/><ellipse cx="563" cy="417" rx="121" ry="96" transform="rotate(-18 563 417)"/></g></mask>
+                    <mask id="mouth-region" maskUnits="userSpaceOnUse" x="0" y="0" width="1086" height="1448"><ellipse fill="white" cx="522" cy="676" rx="128" ry="84" transform="rotate(-17 522 676)" filter="url(#face-feather)"/></mask>
+                  </defs>
+                  <image id="portrait-base" href="assets/pixel-person/neutral.png" width="1086" height="1448" preserveAspectRatio="none"/>
+                  <g mask="url(#eye-region)"><image id="eyes-a" class="face-patch" width="1086" height="1448" preserveAspectRatio="none"/><image id="eyes-b" class="face-patch" width="1086" height="1448" preserveAspectRatio="none"/></g>
+                  <g mask="url(#mouth-region)"><image id="mouth-a" class="face-patch" width="1086" height="1448" preserveAspectRatio="none"/><image id="mouth-b" class="face-patch" width="1086" height="1448" preserveAspectRatio="none"/></g>
+                </svg>
+              </g>
+              <g class="comic-mood comic-angry" aria-hidden="true">
+                <g class="anger-mark" transform="translate(278 134)"><path d="M0 -18 L4 -4 L18 0 L4 4 L0 18 L-4 4 L-18 0 L-4 -4Z"/></g>
+                <g class="anger-steam"><path d="M121 157 Q107 147 117 137 Q126 128 115 119"/><path d="M134 148 Q123 139 132 130"/></g>
+              </g>
+              <g class="comic-mood comic-curious" aria-hidden="true"><text x="278" y="151" class="comic-question">?</text><text x="302" y="172" class="comic-question small-question">?</text><path class="question-trail" d="M274 181 Q278 174 283 176"/></g>
+              <g class="comic-mood comic-happy" aria-hidden="true"><path class="sparkle sparkle-one" d="M126 135 L131 146 L142 151 L131 156 L126 167 L121 156 L110 151 L121 146Z"/><path class="sparkle sparkle-two" d="M283 160 L287 169 L296 173 L287 177 L283 186 L279 177 L270 173 L279 169Z"/><path class="comic-heart" d="M282 127 C274 118 263 129 271 136 L282 146 L293 136 C301 129 290 118 282 127Z"/></g>
+              <g class="comic-mood comic-neutral" aria-hidden="true"><g class="calm-flower" transform="translate(284 155)"><circle cx="0" cy="-7" r="6"/><circle cx="7" cy="0" r="6"/><circle cx="0" cy="7" r="6"/><circle cx="-7" cy="0" r="6"/><circle class="flower-center" r="4"/></g><path class="calm-breeze" d="M265 178 Q278 168 287 175 Q292 181 285 184"/></g>
+              <g class="heart"><path d="M294 145 C280 131 263 148 277 160 L294 176 L311 160 C325 148 308 131 294 145Z"/></g>
+              <g class="thought-dots"><circle cx="283" cy="150" r="4"/><circle cx="297" cy="140" r="4"/><circle cx="311" cy="150" r="4"/></g>
+              <g class="sound-bars" aria-hidden="true"><rect x="170" y="304" width="5" height="10" rx="2.5"/><rect x="181" y="299" width="5" height="20" rx="2.5"/><rect x="192" y="294" width="5" height="30" rx="2.5"/><rect x="203" y="299" width="5" height="20" rx="2.5"/><rect x="214" y="304" width="5" height="10" rx="2.5"/></g>
+              <text x="195" y="354" text-anchor="middle" class="screen-heading" id="screen-heading">今天想聊点什么？</text>
+              <text x="195" y="384" text-anchor="middle" class="screen-message" id="screen-message"><tspan x="195">按住下方按钮，演示一次提问</tspan></text>
+              <text x="195" y="427" text-anchor="middle" class="screen-hint" id="screen-hint">轻点洪起 · 摸摸头</text>
+            </svg>
+            <button id="pet-touch" class="pet-touch" type="button" aria-label="摸摸洪起的头"></button>
+          </div>
+          <span class="device-key" aria-hidden="true"></span>
+        </div>
+        <div class="device-actions"><button id="record-button" class="record-button" type="button"><svg width="19" height="23" viewBox="0 0 24 28" aria-hidden="true"><rect x="8" y="2" width="8" height="15" rx="4"/><path d="M4 12v2a8 8 0 0 0 16 0v-2M12 22v4M8 26h8"/></svg><span>按住说话</span></button><button id="cancel-button" class="quiet-button" type="button">取消</button></div>
+        <p class="stage-note">按钮演示状态变化，不会使用麦克风或调用模型。</p>
+      </section>
+      <aside class="controls" aria-label="预览控制">
+        <div class="control-heading"><span class="eyebrow">LIVE PREVIEW</span><h2>看看洪起的每个状态</h2><p>按下方状态切换，也可以直接摸摸它。</p></div>
+        <label class="field-label" for="avatar-style">桌宠形象</label>
+        <select id="avatar-style"><option value="pixel-person">像素人物</option><option value="portrait">真人照片</option><option value="original">圆形洪起</option></select>
+        <div class="face-editor" id="face-editor">
+          <span class="face-label">眼睛</span><div class="face-buttons"><button type="button" data-eyes="neutral">睁眼</button><button type="button" data-eyes="eyes-half">半闭</button><button type="button" data-eyes="blink">闭眼</button><button type="button" data-eyes="curious">疑惑</button><button type="button" id="blink-button">眨一下</button></div>
+          <span class="face-label">嘴巴</span><div class="face-buttons"><button type="button" data-mouth="neutral">闭嘴</button><button type="button" data-mouth="talk-small">微张</button><button type="button" data-mouth="talk-open">张嘴</button><button type="button" data-mouth="happy">微笑</button><button type="button" data-mouth="sad">难过</button></div>
+          <label class="blink-setting"><input type="checkbox" id="auto-blink" checked>自动眨眼，可与说话同时进行</label>
+          <div class="blink-range"><span>随机间隔</span><label><input id="blink-min" type="number" min="0.5" max="60" step="0.5" value="3" aria-label="眨眼最短间隔（秒）"> 秒</label><span>～</span><label><input id="blink-max" type="number" min="0.5" max="60" step="0.5" value="7" aria-label="眨眼最长间隔（秒）"> 秒</label></div>
+          <p class="blink-note">半闭 → 闭眼 → 睁眼，眼睛与嘴巴独立变化。</p>
+        </div>
+        <div class="state-grid" id="state-controls">
+          <button type="button" data-state="idle" aria-pressed="true"><span>○</span>待机</button>
+          <button type="button" data-state="listening" aria-pressed="false"><span>≋</span>聆听</button>
+          <button type="button" data-state="thinking" aria-pressed="false"><span>···</span>思考</button>
+          <button type="button" data-state="speaking" aria-pressed="false"><span>♪</span>回答</button>
+          <button type="button" data-state="offline" aria-pressed="false"><span>⌁</span>离线</button>
+          <button type="button" data-state="error" aria-pressed="false"><span>!</span>失败</button>
+        </div>
+        <div class="divider"></div>
+        <label class="field-label" for="answer-text">回答字幕</label>
+        <textarea id="answer-text" rows="3" maxlength="100">你好，我是洪起！你可以问我简单的问题，也可以摸摸我的头。</textarea>
+        <div class="field-bottom"><span>编辑后可在“回答”状态查看</span><span id="text-count">0 / 100</span></div>
+        <label class="field-label" for="emotion">情绪表情</label>
+        <select id="emotion"><option value="happy">开心 · 星星与爱心</option><option value="neutral">平静 · 小花与轻风</option><option value="curious">疑惑 · 问号</option><option value="angry">生气 · 十字星与冒气</option><option value="sad">难过</option></select>
+        <div class="action-row"><button id="demo-button" class="primary-button" type="button">自动演示一轮</button><button id="wave-button" class="secondary-button" type="button">挥挥手</button></div>
+        <div class="current-state" aria-live="polite"><span class="state-marker"></span><div><strong id="state-title">待机</strong><p id="state-detail">本地呼吸、眨眼动画</p></div><button id="retry-button" type="button" hidden>重试</button></div>
+        <p class="preview-note">这是外观原型，尚未连接开发板或语音服务。实际屏幕效果需要实机确认。</p>
+      </aside>
+    </div>
+    <footer class="page-footer"><span>本地语音识别 / 本地语音合成 / DeepSeek API</span><span id="reload-status">本地预览</span></footer>
+  </main>
+  <script src="avatar.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

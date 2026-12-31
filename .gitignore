@@ -1,0 +1,20 @@
+# Local secrets and machine-specific config
+deepseek.local.json
+*.local.json
+.env
+.env.*
+
+# Recordings, models, and runtime leftovers
+*.wav
+*.onnx
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,13 @@
+{
+  "target": "Solution v2.4.0.34 / SF32LB525 / 390x450",
+  "package": "JA_2048.zip",
+  "bytes": 7837,
+  "sha256": "749e9e62915d4b7f5d23a3479d61fde5e6ef6ea5bffae98a1ce10d6d1d0a60a6",
+  "files": {
+    "JA_2048_engine.js": 4236,
+    "JA_2048_language.js": 712,
+    "JA_2048_main.js": 11272,
+    "JA_2048_thumb.bin": 16208
+  },
+  "verification": "ZIP and CRC passed; see hardware-install-status.json for device validation"
+}
